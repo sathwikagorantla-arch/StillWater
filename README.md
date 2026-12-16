@@ -6,7 +6,7 @@ Stillwater is a data reliability monitoring application that helps you understan
 
 Built with 🐍 Python, 🎈 Streamlit, and 🐼 Pandas.
 
-🚀 Live Demo(Try it out): https://stillwater.streamlit.app/
+🚀 **Live Demo:** [🌊 Explore Stillwater](https://stillwater.streamlit.app/)
 
 ---
 
